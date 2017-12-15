@@ -22,7 +22,7 @@ x[id] = [pos]` - example: `x0 = 10
 #complete_dynamics
 { mode [id]:
      uav: [mode-name]
-     queu: [mode-name]
+     queue: [mode-name]
 }
 ```
 ### UAV dynamics
