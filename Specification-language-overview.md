@@ -15,6 +15,7 @@ Include each of the following sections, in order:
 #sensors
 x[id] = [pos]` - example: `x0 = 10
 ```
+example: `x0 = 10
 
 
 ### Complete dynamics
