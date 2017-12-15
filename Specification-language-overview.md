@@ -20,11 +20,10 @@ Include each of the following sections, in order:
 
 `#complete_dynamics`
 
-`{ mode [id]:
-
+```
+{ mode [id]:
      uav: [mode-name]
-
      queue: [mode-name]
-
-}`
+}
+```
 
