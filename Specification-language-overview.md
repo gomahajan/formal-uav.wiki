@@ -11,16 +11,15 @@ Include each of the following sections, in order:
 
 ###Sensor positions:
 
-`#sensors`
-
-`x[id] = [pos]` - example: `x0 = 10`
+```
+#sensors
+x[id] = [pos]` - example: `x0 = 10
+```
 
 
 ###Complete dynamics
-
-`#complete_dynamics`
-
 ```
+#complete_dynamics
 { mode [id]:
      uav: [mode-name]
      queue: [mode-name]
