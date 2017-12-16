@@ -13,15 +13,6 @@ Include each of the following sections, in order:
 
 Default for all unassigned variables is [0,100] 
 
-### Sensor positions:
-
-```
-#sensors
-x[id] = [pos]`
-```
-example: `x0 = 10
-
-
 ### Complete dynamics
 ```
 #complete_dynamics
@@ -41,6 +32,7 @@ example: `x0 = 10
 ### Sensor dynamics (one instance per sensor)
 ```
 #sensor [id]
+x = [position] // x-position of relevant sensor
 [mode-name]:
     d/dt(q) = [formula]
 ```
