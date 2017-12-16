@@ -44,3 +44,6 @@ example: `x0 = 10
     d/dt(q) = [formula]
 ```
 
+
+### Other
+`// this is a comment`
