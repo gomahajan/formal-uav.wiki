@@ -18,7 +18,7 @@ Default for all unassigned variables is [0,100]
 #complete_dynamics
 mode [id]: // id must be an int
      uav: [mode-name]
-     queue: [mode-name]
+     sensor: [mode-name]
 
 ```
 ### UAV dynamics
@@ -31,7 +31,7 @@ mode [id]: // id must be an int
 
 ### Sensor dynamics (one instance per sensor)
 ```
-#sensor [id]
+#sensor [id] // identified with an int
 x = [position] // x-position of relevant sensor
 [mode-name]:
     d/dt(q) = [formula]
