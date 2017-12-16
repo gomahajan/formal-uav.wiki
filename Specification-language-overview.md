@@ -11,12 +11,13 @@ Include each of the following sections, in order:
 ### Variable domains
 `#domain x [0,100]` with any real-valued inclusive domain
 
+Default for all unassigned variables is [0,100] 
 
 ### Sensor positions:
 
 ```
 #sensors
-x[id] = [pos]` - example: `x0 = 10
+x[id] = [pos]`
 ```
 example: `x0 = 10
 
