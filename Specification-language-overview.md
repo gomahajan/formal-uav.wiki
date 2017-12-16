@@ -8,6 +8,9 @@ Include each of the following sections, in order:
 
 `#define [var] [value]`
 
+### Variable domains
+`#domain x [0,100]` with any real-valued inclusive domain
+
 
 ### Sensor positions:
 
