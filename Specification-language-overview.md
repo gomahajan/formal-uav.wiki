@@ -16,7 +16,7 @@ Default for all unassigned variables is [0,100]
 ### Complete dynamics
 ```
 #complete_dynamics
-mode [id]:
+mode [id]: // id must be an int
      uav: [mode-name]
      queue: [mode-name]
 
