@@ -14,6 +14,7 @@ Include each of the following sections, in order:
 Default for all unassigned variables is [0,100] 
 
 ### Complete dynamics
+Used to related the modes of the uav and the modes of the sensor
 ```
 #complete_dynamics
 mode [id]: // id must be an int
