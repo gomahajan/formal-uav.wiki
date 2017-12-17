@@ -38,6 +38,5 @@ x = [position] // x-position of relevant sensor
     d/dt(q) = [formula]
 ```
 
-
 ### Other
 `// this is a comment`
