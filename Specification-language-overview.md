@@ -13,6 +13,12 @@ Include each of the following sections, in order:
 
 Default for all unassigned variables is [0,100] 
 
+### Initial params
+Initial values for various params:
+
+p0,p1: invariant
+p2,p3: guards for switching modes 
+
 ### Complete dynamics
 Used to related the modes of the uav and the modes of the sensor
 ```
