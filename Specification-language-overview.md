@@ -23,7 +23,11 @@ mode [id]: // id must be an int
      sensor: [mode-name]
 
 ```
-### UAV dynamics
+### Variables (optional)
+```
+[name] = [expression]
+```
+### UAV dynamics and control program
 ```
 #uav
 [mode-name]:
