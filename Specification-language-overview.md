@@ -25,6 +25,7 @@ mode [id]: // id must be an int
 ```
 ### Variables (optional)
 ```
+#variables
 [name] = [expression]
 ```
 ### UAV dynamics and control program
