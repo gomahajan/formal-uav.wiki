@@ -30,6 +30,7 @@ mode [id]: // id must be an int
 ```
 ### UAV dynamics and control program
 ```
+num_holes = x
 #uav
 [mode-name]:
     d/dt(x) = [formula]
