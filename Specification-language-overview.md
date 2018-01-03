@@ -43,6 +43,11 @@ x = [position] // x-position of relevant sensor
 [mode-name]:
     d/dt(q) = [formula]
 ```
+### Invariant structure - defined without b/q indices
+```
+#invariant
+((b >= p0) && (s1_q <= p1) && ((s2_q + p2) <= s1_q)) || ((b >= p3) && (s1_q <= p5) && ((s1_q + p4) <= s2_q))
+```
 
 ### Other
 `// this is a comment`
