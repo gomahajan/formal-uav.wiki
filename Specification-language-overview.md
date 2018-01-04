@@ -35,6 +35,9 @@ num_holes = x
 [mode-name]:
     d/dt(x) = [formula]
     d/dt(b) = [formula]
+    program {
+    [predicates]
+    }
 ```
 
 ### Sensor dynamics (one instance per sensor)
