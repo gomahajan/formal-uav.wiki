@@ -39,6 +39,7 @@ num_holes = x
     [predicates]
     }
 ```
+program is optional when defining a UAV mode
 
 ### Sensor dynamics (one instance per sensor)
 ```
