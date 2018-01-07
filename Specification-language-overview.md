@@ -9,7 +9,7 @@ Include each of the following sections, in order:
 `#define [var] [value]`
 
 ### Variable domains
-`#domain x [0,100]` with any real-valued inclusive domain
+`#domain x [0,100]` with any real-valued inclusive domain. [,100] denotes [-INFTY,100]
 
 Default for all unassigned variables is [0,100] 
 
